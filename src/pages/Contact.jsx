@@ -217,7 +217,7 @@ const Contact = () => {
             <div className="card p-4">
               <div className="aspect-w-16 aspect-h-9 rounded-lg overflow-hidden">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3965.4464779858447!2d106.8434359!3d-6.2297536!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3eb1e8d0c0d%3A0x5e1a3c8c4d6e8b9a!2sOffice%20Tower%20Eightyeight%40Kasablanka!5e0!3m2!1sen!2sid!4v1703123456789!5m2!1sen!2sid"
+                  src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3966.299822715159!2d106.841177!3d-6.224141!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNsKwMTMnMjYuOSJTIDEwNsKwNTAnMjguMiJF!5e0!3m2!1sid!2sid!4v1754202420955!5m2!1sid!2sid"
                   width="100%"
                   height="400"
                   style={{ border: 0 }}
